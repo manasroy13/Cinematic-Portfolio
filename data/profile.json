@@ -1,0 +1,176 @@
+{
+  "name": {
+    "first": "Chaudhary Manas",
+    "last": "Ray",
+    "full": "Chaudhary Manas Ray"
+  },
+  "signature": "Manas",
+  "email": "mkroy030719@gmail.com",
+  "tagline": "Building Intelligent AI Systems with Computer Vision & Machine Learning",
+  "description": "AI/ML Engineer and Computer Vision enthusiast with expertise in machine learning, deep learning, NLP, reinforcement learning, and intelligent AI solutions.",
+  "roles": {
+    "short": "AI/ML Engineer",
+    "detailed": "AI/ML Research Intern | Computer Vision | Deep Learning"
+  },
+  "location": {
+    "based": "Bangalore, India",
+    "availability": "India / Remote"
+  },
+  "available": true,
+  "bio": "AI/ML enthusiast and Electronics & Electrical Engineering student passionate about Computer Vision, Deep Learning, Reinforcement Learning, and NLP. Currently working as an AI/ML Research Intern at the Indian Institute of Science (IISc), Bangalore, developing real-time human pose estimation and correction systems using keypoint-based computer vision techniques. Passionate about building intelligent AI solutions that bridge research with real-world applications.",
+  "stats": [
+    { "value": "1+", "label": "Research Internship" },
+    { "value": "4+", "label": "AI Projects" },
+    { "value": "2", "label": "IEEE Publications" },
+    { "value": "1", "label": "Patent Published" }
+  ],
+  "skills": [
+    "Python",
+    "SQL",
+    "C++",
+    "Machine Learning",
+    "Deep Learning",
+    "Computer Vision",
+    "Natural Language Processing",
+    "Reinforcement Learning",
+    "PyTorch",
+    "TensorFlow",
+    "OpenCV",
+    "Ultralytics",
+    "NumPy",
+    "Pandas",
+    "Git",
+    "GitHub",
+    "Jupyter Notebook",
+    "VS Code"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "AI/ML Research Intern",
+      "company": "Indian Institute of Science (IISc), Bangalore",
+      "companyShort": "IISc",
+      "type": "Internship",
+      "location": "Bangalore, India",
+      "period": "Jan 2026",
+      "periodEnd": "Present",
+      "bullets": [
+        "Developing a real-time human pose estimation and correction system using computer vision.",
+        "Implementing joint-angle computation and skeletal analysis for posture correction.",
+        "Analyzing pose instability, occlusion, and noisy keypoint detection.",
+        "Evaluating system accuracy, consistency, and real-time performance.",
+        "Collaborating with researchers to improve pose analysis techniques."
+      ],
+      "desc": "Research and development of AI-powered pose estimation and correction systems using Computer Vision and Deep Learning.",
+      "tech": ["Python", "PyTorch", "TensorFlow", "OpenCV", "Computer Vision", "Deep Learning"]
+      
+    },
+    {
+      "id": 2,
+      "role": "PLM Intern",
+      "company": "Capgemini",
+      "companyShort": "Capgemini",
+      "type": "Internship",
+      "location": "Bangalore, India",
+      "period": "Apr 2026",
+      "periodEnd": "Jun 2026",
+      "bullets": [
+       "Worked on the 3DEXPERIENCE platform to understand Product Lifecycle Management (PLM) workflows.",
+      "Explored engineering data management and digital product development processes.",
+      "Collaborated with team members to analyze enterprise PLM solutions and business workflows.",
+      "Gained hands-on experience with Dassault Systèmes' 3DEXPERIENCE platform and PLM concepts.",
+      "Strengthened problem-solving, collaboration, and technical documentation skills in an enterprise environment."
+    ],
+    "desc": "Worked as a PLM Intern at Capgemini, gaining practical experience with the 3DEXPERIENCE platform, Product Lifecycle Management workflows, and enterprise engineering solutions.",
+    "tech": [
+      "3DEXPERIENCE",
+      "PLM",
+      "Dassault Systèmes",
+      "Engineering Data Management",
+      "Product Lifecycle Management",
+      "Enterprise Solutions"
+    ]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Human Pose Estimation & Pose Correction",
+      "subtitle": "Real-Time AI Pose Analysis",
+      "type": "Computer Vision",
+      "link": "",
+      "image": "/assets/Human Pose Detection.png",
+      "tech": ["Python", "OpenCV", "PyTorch", "TensorFlow", "Computer Vision"],
+      "desc": "Developed a real-time pose estimation and correction system using keypoint-based computer vision techniques for posture analysis and exercise correction."
+    },
+    {
+      "id": 2,
+      "title": "Automatic Detection on DOTA Dataset",
+      "subtitle": "YOLOv8 Object Detection",
+      "type": "Deep Learning",
+      "link": "https://github.com/manasroy13/Automatic-object-Detection-DOTA-Dataset-",
+      "image": "/assets/Dota.png",
+      "tech": ["YOLOv8", "PyTorch", "OpenCV", "Ultralytics"],
+      "desc": "Built an aerial object detection pipeline using YOLOv8 for detecting small and dense objects in satellite imagery."
+    },
+    {
+      "id": 3,
+      "title": "Intelligent Path Planning",
+      "subtitle": "Reinforcement Learning",
+      "type": "AI",
+      "link": "https://github.com/manasroy13/Intelligent-Path-Planning-using-Reinforcement-Learning",
+      "image": "/assets/Intelligent Path Planning.png",
+      "tech": ["Python", "Q-Learning", "SARSA", "Reinforcement Learning"],
+      "desc": "Implemented intelligent path planning using Reinforcement Learning algorithms including Q-Learning and SARSA."
+    },
+    {
+      "id": 4,
+      "title": "CineSuggest",
+      "subtitle": "Movie Recommendation Engine",
+      "type": "Machine Learning",
+      "link": "https://github.com/manasroy13/Cine-Suggest-ML-Based-Movie-Recommendation-Engine",
+      "image": "/assets/Movie Recommendation Engine.png",
+      "tech": ["Python", "NLP", "TF-IDF", "Machine Learning"],
+      "desc": "Developed a content-based movie recommendation system using TF-IDF vectorization and cosine similarity."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "Automatic Headlight Control System",
+      "platform": "Patent",
+      "year": "2025",
+      "link": "https://drive.google.com/file/d/1hDKgltz8nM5muU2Cp0q3PrlTOJLZX-pw/view?usp=drivesdk",
+      "desc": "Patent published on Automatic Headlight Control System based on ambient light conditions."
+    },
+    {
+      "id": 2,
+      "title": "Smart Pavement Repair Bot with IoT & ML",
+      "platform": "IEEE ICMSCI",
+      "year": "2025",
+      "link": "https://drive.google.com/file/d/1nXYl4LGQ7EcHRJg8eU2tG55DhcyAA8PI/view?usp=drivesdk",
+      "desc": "Presented an IoT and Machine Learning based smart pavement repair system."
+    },
+    {
+      "id": 3,
+      "title": "AI-Optimized VLSI Amplifier for V2V Communication",
+      "platform": "IEEE ICICT",
+      "year": "2025",
+      "link": "https://drive.google.com/file/d/1jdShb4ZEVR6VrX14gERBb20RBYj823gP/view?usp=drivesdk",
+      "desc": "Presented research on AI-optimized VLSI amplifier for Vehicle-to-Vehicle communication."
+    },
+    {
+      "id": 4,
+      "title": "Emerging Nano Microsensors and Devices",
+      "platform": "IIT Guwahati",
+      "year": "2023",
+      "link": "https://drive.google.com/file/d/1vN2y38bPccMiO6JYuN80kDw-HdTJMHoK/view?usp=drivesdk",
+      "desc": "IEEE certified in Emerging Nano Microsensors and Devices."
+    }
+  ],
+  "socials": [
+    { "label": "GitHub", "href": "https://github.com/manasroy13" },
+    { "label": "LinkedIn", "href": "https://linkedin.com/in/manasroy13" },
+    { "label": "Email", "href": "mailto:mkroy030719@gmail.com" }
+  ]
+}

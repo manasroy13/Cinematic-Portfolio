@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "AI/ML Portfolio 2026"
+  },
+  "hero": {
+    "taglineHighlight": "AI Systems",
+    "freelanceNote": "Open to AI/ML research, computer vision, and intelligent automation opportunities.",
+    "availableLabel": "Available for opportunities",
+    "pills": ["Computer Vision", "Deep Learning", "Machine Learning", "NLP"],
+    "specialistStat": { "value": "CV + ML", "label": "Specialist" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Research\ninternship", "AI\nprojects", "IEEE\npublications"]
+  },
+  "footer": {
+    "eyebrow": "Available for research, internships, and AI collaborations",
+    "ctaLines": ["Building intelligent", "systems that matter"],
+    "ctaAccent": "one model at a time."
+  }
+}
