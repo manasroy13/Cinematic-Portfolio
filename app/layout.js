@@ -32,12 +32,12 @@ const description =
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Jyoti Sinha | Software Engineer',
-    template: '%s | Jyoti Sinha',
+    default: 'Chaudhary Manas Ray | AI/ML Engineer',
+    template: '%s | Chaudhary Manas Ray',
   },
   description,
   keywords: [
-    'Jyoti Sinha',
+    'Chaudhary Manas Ray',
     'Control-M SME',
     'Control-M Administrator',
     'Production Support',
@@ -48,27 +48,27 @@ export const metadata = {
     'UiPath RPA',
     'Singapore',
   ],
-  authors: [{ name: 'Jyoti Sinha', url: SITE_URL }],
-  creator: 'Jyoti Sinha',
+  authors: [{ name: 'Chaudhary Manas Ray', url: SITE_URL }],
+  creator: 'Chaudhary Manas Ray',
   openGraph: {
     type: 'website',
     locale: 'en_SG',
     url: SITE_URL,
-    siteName: 'Jyoti Sinha',
-    title: 'Jyoti Sinha | Control-M SME',
+    siteName: 'Chaudhary Manas Ray',
+    title: 'Chaudhary Manas Ray | AI/ML Engineer',
     description,
     images: [
       {
         url: '/opengraph-image',
         width: 1200,
         height: 630,
-        alt: 'Jyoti Sinha | Control-M SME Portfolio',
+        alt: 'Chaudhary Manas Ray | AI/ML Engineer',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jyoti Sinha | Control-M SME',
+    title: 'Chaudhary Manas Ray | AI/ML Engineer',
     description,
     images: ['/opengraph-image'],
   },
@@ -117,10 +117,10 @@ export default function RootLayout({ children }) {
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Person',
-              name: 'Jyoti Sinha',
+              name: 'Chaudhary Manas Ray',
               url: SITE_URL,
-              email: 'jyotisinha0526@gmail.com',
-              jobTitle: 'Control-M SME',
+              email: 'mkroy030719@gmail.com',
+              jobTitle: 'AI/ML Engineer',
               sameAs: [
                 'https://ctm-log-analyzer.netlify.app/',
                 'https://www.linkedin.com/feed/update/urn:li:activity:7453443679396003840/',
